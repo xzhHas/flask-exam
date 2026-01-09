@@ -1,0 +1,26 @@
+# Development Configuration
+FLASK_CONFIG: "development"
+SECRET_KEY: "dev-secret-key"
+JWT_SECRET_KEY: "dev-jwt-secret-key"
+
+# Database
+SQLALCHEMY_DATABASE_URI: "sqlite:///data/data-dev.sqlite"
+
+# Mail
+MAIL_SERVER: "smtp.163.com"
+MAIL_PORT: 465
+MAIL_USE_TLS: false
+MAIL_USE_SSL: true
+MAIL_USERNAME: ""
+MAIL_PASSWORD: ""
+FLASKY_MAIL_SENDER: "仁爱社团在线考试系统管理员"
+
+# Admin
+FLASKY_ADMIN: ""
+FLASKY_ADMIN_PASSWORD: ""
+
+# Frontend
+FRONTEND_URL: "http://localhost:80"
+
+# Redis
+REDIS_URL: "redis://localhost:63790/0"

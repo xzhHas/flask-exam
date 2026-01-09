@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>账号审核通过</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #f6f8fa;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 30px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .content {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #764ba2;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    .footer {
+      background-color: #f6f8fa;
+      padding: 20px;
+      text-align: center;
+      color: #999;
+      font-size: 12px;
+    }
+
+    p {
+      line-height: 1.6;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>仁爱社团在线考试系统</h1>
+    </div>
+    <div class="content">
+      <p>亲爱的 {{ user.username }}：</p>
+      <p>恭喜您！您的账号注册申请已通过审核。</p>
+      <p>现在您可以登录系统参加考试了。</p>
+      <a href="{{ login_url }}" class="btn">立即登录</a>
+    </div>
+    <div class="footer">
+      <p>此邮件由系统自动发送，请勿回复。</p>
+      <p>发送时间：{{ send_time }}</p>
+    </div>
+  </div>
+</body>
+
+</html>
